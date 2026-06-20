@@ -38,6 +38,7 @@ declare global {
           resource: PgResource<any, any, any, any, any>;
         }
       ): string;
+      simpleCollectionAggregatesField(this: Inflection, name: string): string;
       groupedAggregatesContainerField(
         this: Inflection,
         details: {
@@ -147,6 +148,9 @@ export const PgAggregatesInflectorsPlugin: GraphileConfig.Plugin = {
       },
       aggregatesContainerField(_preset, _details) {
         return "aggregates";
+      },
+      simpleCollectionAggregatesField(_preset, name) {
+        return `${name}Aggregates`;
       },
       groupedAggregatesContainerField(_preset, _details) {
         return "groupedAggregates";

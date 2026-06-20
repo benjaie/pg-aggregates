@@ -1,4 +1,5 @@
 import { PgAggregatesAddAggregateTypesPlugin } from "./AddAggregateTypesPlugin.js";
+import { PgAggregatesAddSimpleCollectionAggregatesPlugin } from "./AddSimpleCollectionAggregatesPlugin.js";
 import { PgAggregatesAddConnectionAggregatesPlugin } from "./AddConnectionAggregatesPlugin.js";
 import { PgAggregatesAddConnectionGroupedAggregatesPlugin } from "./AddConnectionGroupedAggregatesPlugin.js";
 import { PgAggregatesAddGroupByAggregateEnumsPlugin } from "./AddGroupByAggregateEnumsPlugin.js";
@@ -19,6 +20,7 @@ export const PgAggregatesPreset: GraphileConfig.Preset = {
     PgAggregatesAddGroupByAggregateEnumValuesForAttributesPlugin,
     PgAggregatesAddHavingAggregateTypesPlugin,
     PgAggregatesAddAggregateTypesPlugin,
+    PgAggregatesAddSimpleCollectionAggregatesPlugin,
     PgAggregatesAddConnectionAggregatesPlugin,
     PgAggregatesAddConnectionGroupedAggregatesPlugin,
     PgAggregatesOrderByAggregatesPlugin,
